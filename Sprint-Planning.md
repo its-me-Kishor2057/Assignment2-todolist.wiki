@@ -12,11 +12,11 @@ This document outlines the process and agenda for Sprint Planning of the Laravel
 
 - **Sprint Number:** 1  
 - **Sprint Duration:** 7 days  
-- **Start Date:** [Insert Start Date]  
-- **End Date:** [Insert End Date]  
-- **Product Owner:** [Your Name or Role]  
-- **Scrum Master:** [Optional]  
-- **Development Team Members:** [List of contributors, if any]
+- **Start Date:** 1st April 2025  
+- **End Date:** 8th April 2025  
+- **Product Owner:** Kishor Bahadur Giri  
+- **Scrum Master:** Aditya Shah
+- **Development Team Members:** [Kishor Bahadur Giri, Aditya Shah, Ranjit Shrestha, Ayush Jwarchan]
 
 ---
 
