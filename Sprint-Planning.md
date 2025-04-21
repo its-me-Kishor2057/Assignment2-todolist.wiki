@@ -58,7 +58,7 @@ This document outlines the process and agenda for Sprint Planning of the Laravel
 ## 🧰 Pre-Meeting Preparation
 
 - **Product Owner:** Ensure backlog is organized and prioritized.  
-- **Scrum Master (if any):** Prepare logistics and tools.  
+- **Scrum Master :** Prepare logistics and tools.  
 - **Team:** Review backlog and dependencies.
 
 ---
